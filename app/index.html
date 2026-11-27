@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Deal Rush — Black Friday &amp; Cyber Monday Deal Finder 2026</title>
+<meta name="description" content="Real Black Friday and Cyber Monday deals, checked 27 Nov 2026. Search and filter by category, store and discount, with an honest verdict on every deal.">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='7' fill='%23c81e1e'/%3E%3Ctext x='16' y='23' font-size='18' font-weight='bold' text-anchor='middle' fill='%23f5b301'%3E%25%3C/text%3E%3C/svg%3E">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header class="topbar">
+  <span><strong>DEAL RUSH</strong> · Black Friday Deal Finder</span>
+  <span>Black Friday 27 Nov · Cyber Monday 30 Nov 2026</span>
+</header>
+
+<section class="hero">
+  <h1>Black Friday deals,<br><span class="gold">checked today — not guessed.</span></h1>
+  <p class="lede">21 real deals from Amazon, Walmart, Best Buy, Target and Costco, each with its sale price, usual price, store link and the time it was checked — plus an honest verdict on whether it is really a deal.</p>
+  <span class="dates">All prices checked 27 Nov 2026, 14:00 WIB · Sale runs through Cyber Monday 30 Nov</span>
+</section>
+
+<section class="stats" id="stats-bar" aria-label="Deal summary"></section>
+
+<div class="controls" role="search">
+  <div class="field grow">
+    <label for="search">Search deals</label>
+    <input id="search" type="search" placeholder="Try “AirPods”, “TV”, “Dyson”…" autocomplete="off">
+  </div>
+  <div class="field">
+    <label for="category-filter">Category</label>
+    <select id="category-filter"></select>
+  </div>
+  <div class="field">
+    <label for="store-filter">Store</label>
+    <select id="store-filter"></select>
+  </div>
+  <div class="field">
+    <label for="discount-filter">Discount</label>
+    <select id="discount-filter"></select>
+  </div>
+  <div class="field">
+    <label for="sort">Sort by</label>
+    <select id="sort">
+      <option value="discount">Biggest discount</option>
+      <option value="savings">Biggest saving ($)</option>
+      <option value="price-asc">Lowest price</option>
+      <option value="price-desc">Highest price</option>
+    </select>
+  </div>
+  <button class="btn" id="clear-filters" type="button">Clear filters</button>
+</div>
+
+<p class="result-line" id="result-count" aria-live="polite"></p>
+
+<main class="grid" id="deal-grid"></main>
+<div class="empty" id="empty-state" hidden>
+  <h2>No deals match those filters.</h2>
+  <p>Try a different search word, or clear the filters to see all 21 deals again.</p>
+</div>
+
+<section class="howto">
+  <div class="box">
+    <h2>How to use this finder</h2>
+    <ol>
+      <li><strong>Sort by biggest discount</strong> to see the deepest cuts first — the green “Great deal” cards are the ones worth acting on.</li>
+      <li><strong>Read the verdict</strong> on each card: it says why the price is a genuine low or just a routine seasonal cut.</li>
+      <li><strong>Check the store link</strong> before you buy — prices move all day on Black Friday, so confirm the price at checkout.</li>
+    </ol>
+    <p id="checked-note"></p>
+    <p><strong>How we judge a deal:</strong> 50% off or more, or a reported record low, is a Great deal. A 30–49% cut on a product that rarely discounts is a Good deal. Under 30%, or a small dollar cut on a new bundle, is a Weak deal — the price is real, the saving is just small.</p>
+  </div>
+</section>
+
+<footer>
+  <p>Deal Rush — an independent deal finder. Not affiliated with Amazon, Walmart, Best Buy, Target or Costco.</p>
+  <p>Store links go to each store's own search for the named product. Prices were checked 27 Nov 2026 (WIB); confirm the price at checkout before buying.</p>
+</footer>
+
+<script type="module" src="app.js"></script>
+</body>
+</html>
